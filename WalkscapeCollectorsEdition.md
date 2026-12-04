@@ -39,10 +39,10 @@ Pros:
 Cons:
 
 * Because we focus on drops instead of XP, it will be slower leveling  
-* Rare drops and Collectibles come from activities, so you’ll be light on materials to craft high quality tools  
+* Rare drops and Collectibles mostly come from activities, so you’ll be light on materials to craft high quality tools  
 * Spends extra time on skills which you may not care about. If your aim is to be the best swordsmith, this guide will take lots of detours compared to only focusing on specific skills which work towards that goal
 
-We'll be focusing on rare activity drops/collectibles as well as filling out our achievement log as efficiently as possible. If you want to go as quickly as possible for the Achiever capes, you can SKIP most of the collectibles and rare item drops and come back for them later after you have better gear though you will need to do a fair bit of backtracking. There are some things which you *cannot* skip (like the Soup Kitchen Badge which unlocks the Advanced Kitchen) and some which I think you *should* not skip (like the Sticky Finger Shorts and Alien Squeaky Toy which give good early game chest finding bonuses for a relatively small step investment). I've added **\!\!** as a prefix and **bolded** items which I think are critical to acquire as well as $$ as a prefix to other rare drops and \#\# to collectibles to make them easier to identify. There are a few natural places where it makes sense to pause and backtrack to gather missed collectibles: After Wine Grape Stomping when you’ll have a lot of Wine and the Treasure Hunter Outfit, after getting Jade rings, or at the very end after completing all other achievements.
+We'll be focusing on rare activity drops/collectibles as well as filling out our achievement log as efficiently as possible. If you want to go as quickly as possible for the Achiever capes, you can SKIP most of the collectibles and rare item drops and come back for them later after you have better gear though you will need to do a fair bit of backtracking. There are some things which you *cannot* skip (like the Soup Kitchen Badge which unlocks the Advanced Kitchen) and some which I think you *should* not skip (like the Sticky Finger Shorts and Alien Squeaky Toy which give good early game chest finding bonuses for a relatively small step investment). I've added **\!\!** as a prefix and **bolded** items which I think are critical to acquire as well as \$\$ as a prefix to other rare drops and \#\# to collectibles to make them easier to identify. There are a few natural places where it makes sense to pause and backtrack to gather missed collectibles: After Wine Grape Stomping when you’ll have a lot of Wine and the Treasure Hunter Outfit, after getting Jade rings, or at the very end after completing all other achievements.
 
 ## **Which Attributes are best for farming rare items and collectibles?**
 
@@ -59,18 +59,18 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 * You can open up activity chests as you get them, they may have some juicy gear inside which will reduce your grind, but you will run into bag space issues more frequently.  
 * Once you reach GDTE, you can trade in your activity chest equipment to the Mysterious Merchant for activity chips which can then be used to buy items from those chests  
-* Many pieces of chest equipment can be upgraded, some are noted throughout the guide but check here for a full list before trading anything away: [https://wiki.walkscape.app/wiki/Upgraded\_Equipment](https://wiki.walkscape.app/wiki/Upgraded_Equipment)  
+* Many pieces of chest equipment can be upgraded, some are noted throughout the guide but check here for a full list before trading anything away: [https\://wiki.walkscape.app/wiki/Upgraded\_Equipment](https://wiki.walkscape.app/wiki/Upgraded_Equipment)  
 * Only one of the Extreme achievements has any special requirements, they just take tons of time walking. We’ll only be tracking the status of the one Extreme achievement.  
-* Check the job boards every day to see if you can easily complete any jobs, advancing reputations and faction chests drops can have some great rewards.  
+* Check the job boards every week to see if you can easily complete any jobs, advancing reputations and faction chests drops can have some great rewards.  
   * Jarvonia: Kallaheim, Azurazera  
   * Trellin: Granfiddich, Everhaven  
   * Erdwise: Blackspell Port, Everhaven  
   * Halflings: Halfling Campground  
   * Syrenthia: Vastalume  
-* Remember when equipping gear to look for items with GLOBAL bonuses. For example, if you’re looking for Fine Materials on Mining equipment, you’ll miss out on things like the Rusty Spyglass and Trash Grabber. Use the in game gearset tool or the online tool [https://gear.walkscape.app](https://gear.walkscape.app) and filter by activity. This will show all gear which provides any bonus while performing that activity (even global bonuses).  
+* Remember when equipping gear to look for items with GLOBAL bonuses. For example, if you’re looking for Fine Materials on Mining equipment, you’ll miss out on things like the Rusty Spyglass and Trash Grabber. Use the in game gearset tool or an online tool like [https\://gear.walkscape.app](https://gear.walkscape.app) and filter by activity. This will show all gear which provides any bonus while performing that activity (even global bonuses).  
 * You will need to periodically clear your bags while hunting rares. Feel free to drop or sell items you KNOW you won’t need later, but when in doubt return to a bank even if you spend some extra steps doing so.  
   * There is an achievement to hold 1 million coins, I'd highly recommend not dropping any items and banking all loot even on longer grinds  
-* You can check items with requirements here in case I’ve missed any: [https://wiki.walkscape.app/wiki/Category:Items\_With\_Requirements](https://wiki.walkscape.app/wiki/Category:Items_With_Requirements)
+* You can check items with requirements here in case I’ve missed any: [https\://wiki.walkscape.app/wiki/Category:Items\_With\_Requirements](https://wiki.walkscape.app/wiki/Category:Items_With_Requirements)
 
 # ***Walkthrough Part 1 \- Jarvonia***
 
@@ -109,11 +109,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 10/17 | 0/36 | 0/20 | 0/1  
-  Collectibles: 1/52 | Total Achievement Points: 11  
+  Achievements: 10/17 \| 0/36 \| 0/20 \| 0/1  
+  Collectibles: 1/53 \| Total Achievement Points: 11  
   Agility: 5  
-  Fishing: 10 | Foraging: 10 | Hunting: 1 | Mining: 15 | Woodcutting: 15  
-  Carpentry: 25 | Cooking: 10 | Crafting: 5 | Smithing: 15 | Tailoring: 1 | Trinketry: 1
+  Fishing: 10 \| Foraging: 10 \| Hunting: 1 \| Mining: 15 \| Woodcutting: 15  
+  Carpentry: 25 \| Cooking: 10 \| Crafting: 5 \| Smithing: 15 \| Tailoring: 1 \| Trinketry: 1
 
 ## **Starter tools and Agility/Foraging Jumpstart**
 
@@ -125,7 +125,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * Simple Hammer/Wrench/Gold Pan/Chisel/Saw/2x Sewing Needle  
 * Travel West to Casbarant Fields.  
 * Do Classic Skiing 50 times (gets Agility to 20 and unlocks the ability to use Pine Skis).  
-* Do Rabbit Tracking to level 5 Hunter and $$Rabbit Ears  
+* Do Rabbit Tracking to level 5 Hunter and \$\$Rabbit Ears  
 * Do Plains Foraging to level 25 Foraging, 400 total Flax+Hemp and **\!\!Sticky Finger Shorts**. While doing so, make sure you become overencumbered once **\[Easy Achievement 11\]**  
 * Travel North to Nurturing Nook Springs  
 * Do Sledding at least 25 times for part of a normal achievement  
@@ -140,11 +140,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 13/17 | 0/36 | 0/20 | 0/1  
-  Collectibles: 1/52 | Total Achievement Points: 14  
+  Achievements: 13/17 \| 0/36 \| 0/20 \| 0/1  
+  Collectibles: 1/53 \| Total Achievement Points: 14  
   Agility: 30  
-  Fishing: 10 | Foraging: 25 | Hunting: 5 | Mining: 15 | Woodcutting: 15  
-  Carpentry: 25 | Cooking: 10 | Crafting: 5 | Smithing: 15 | Tailoring: 1 | Trinketry: 1
+  Fishing: 10 \| Foraging: 25 \| Hunting: 5 \| Mining: 15 \| Woodcutting: 15  
+  Carpentry: 25 \| Cooking: 10 \| Crafting: 5 \| Smithing: 15 \| Tailoring: 1 \| Trinketry: 1
 
 ## **Woodcutting and Improving Tools**
 
@@ -152,10 +152,10 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go south from Centaham to Coldington  
 * Do Firewood Making until you find the **\!\!Tree Scaling Claws**  
   * Do at least 200 times to unlock the use of the Log Splitter  
-* Do Hut Jumping until you have 75 sticks (including what’s in the bank), and until you get the $$Parkour Gloves  
+* Do Hut Jumping until you have 75 sticks (including what’s in the bank), and until you get the \$\$Parkour Gloves  
   * If you get your gloves but still lack sticks you can stop and hope for good luck when crafting basic tools. Make sure you have enough to reach 15 crafting though. It takes about 60 total basic tool crafts to hit level 15 crafting from level 1\.  
 * Go South from Coldington to the Horn of Respite and do Search Team until you have 30 tokens worth of pins/tags (pins are worth 2, tags are worth 10\) and get the **\!\!Alien Squeaky Toy**  
-* Go Southwest to Sanguine Hills and do Stone Quarry until you find your first pet, the **\!\!Pet Rock**. Begin hatching him as soon as you get him.  
+* Go Southwest to Sanguine Hills and do Stone Quarry until you find your first pet, the **\!\!Pet Rock Egg**. Begin hatching him as soon as you get him.  
 * Go East from Coldingdon to Port Skildar  
 * Buy a Simple Life Vest, a Fishing Lure, and a **\!\!Rusty Diving Helmet**. Also buy 20 fishing lines for crafting. Sell something you got from Coldington to the Frosthook Emporium (6/20).  
 * Go to Centaham and buy the remaining starter items if you didn’t have them before (Simple Hammer/Wrench/Gold Pan/Chisel/Saw/2x Sewing Needle)  
@@ -172,11 +172,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 13/17 | 2/36 | 0/20 | 0/1  
-  Collectibles: 1/52 | Total Achievement Points: 20  
+  Achievements: 13/17 \| 2/36 \| 0/20 \| 0/1  
+  Collectibles: 1/53 \| Total Achievement Points: 20  
   Agility: 40  
-  Fishing: 10 | Foraging: 30 | Hunting: 5 | Mining: 15 | Woodcutting: 30  
-  Carpentry: 25 | Cooking: 10| Crafting: 20 | Smithing: 15 | Tailoring: 1 | Trinketry: 1
+  Fishing: 10 \| Foraging: 30 \| Hunting: 5 \| Mining: 15 \| Woodcutting: 30  
+  Carpentry: 25 \| Cooking: 10\| Crafting: 20 \| Smithing: 15 \| Tailoring: 1 \| Trinketry: 1
 
 ## **Getting Tailored Gear**
 
@@ -184,10 +184,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Bank everything and take out your best **Hunting** gear and 350 plants (excluding Grass, Showdrop, and Moondaisy). Plants you should have include Berries, Flax, Hemp, Nettle, Thistle and Wheat.  
 * Travel back to Frusenholm and do Bird Feeding until you have reached level 25 Hunting and have at least 60 total Grass  
 * Return to Kallaheim and with your best **Carpentry** gear make at least 100 Bronze and/or Copper Arrows. If you lack bars/logs, get some more in the Pit of Pittance and Disenchanted Forrest  
+  * (OPTIONAL) If you want the **\!\!Engraved Leash**, craft at least 250 arrows  
 * Bank everything and take out your best **Hunting** gear including your Hunting Bow, Ring of Homesickness, and all of your Arrows. Also take out the pins/tags you got from Search Team  
-* Go to the Horn of Respite, sell your pins/tags (7/20), buy a $$Quaint Quiver, a **\!\!Rusty Diving Torso**, and the **\!\!Black Eye Peak Wilderness Permit** **\[Collectible 2\]** (you should have at least 100 additional tokens from achievement rewards).  
-* Go Southwest to Sanguine Hills and do Wolf Hunting to level 35 and until you have enough hide to make 60 Basic Leather (each one takes 1 Basic Hide or 5 Hide Scraps).  
-*  Return to Kallaheim and take out your best **Quality Outcome Tailoring** gear, as well as your 200 Linen Cloth, 60 Grass and enough Hide/Hide Scraps to make 60 Basic Leather  
+* Go to the Horn of Respite, sell your pins/tags (7/20), buy a \$\$Quaint Quiver, a **\!\!Rusty Diving Torso**, and the **\!\!Black Eye Peak Wilderness Permit** **\[Collectible 2\]** (you should have at least 100 additional tokens from achievement rewards).  
+* Go Southwest to Sanguine Hills and do Wolf Hunting to level 35, the **\!\!Engraved Leash** and until you have enough hide to make 60 Basic Leather (each one takes 1 Basic Hide or 5 Hide Scraps). If you decide to skip the leash come back and farm for it after you return to Jarvonia in Part 3\.  
+*  Return to Kallaheim and take out your best **Quality Outcome Tailoring** gear, as well as your 200 Linen Cloth, 60 Grass and enough Hide/Hide Scraps to make 60 Basic Leather.   
 * Go to Frusenholm and turn all of your Hide/Hide Scraps into Basic Leather. Create Grassknot and Apprentice gear. Once you reach the level for the next item begin crafting it until you can make and equip Apprentice gear. Keep making Apprentice items until you get Great (Blue) quality of each (prioritizing Gloves), then do the same for Grassknot (again prioritizing Gloves). If you get Blue quality for every piece save the rest of your materials.  
   * Grassknot Mitts (13) \> Chaps (15) \> Tunic (17) \> Apprentice Handwear (18) \> Breeches (20) \> Vest (22)  
 * Return to Kallaheim and if you have any leftover Leather and Spruce Logs/Planks, using your best **Quality Outcome Carpentry** gear create the best Comfy Fishing Chair that you can.  
@@ -196,11 +197,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 13/17 | 2/36 | 0/20 | 0/1  
-  Collectibles: 2/52 | Total Achievement Points: 21  
+  Achievements: 13/17 \| 2/36 \| 0/20 \| 0/1  
+  Collectibles: 2/53 \| Total Achievement Points: 21  
   Agility: 40  
-  Fishing: 10 | Foraging: 30 | Hunting: 35 | Mining: 15 | Woodcutting: 30  
-  Carpentry: 25 | Cooking: 10| Crafting: 20 | Smithing: 15 | Tailoring: 25 | Trinketry: 1
+  Fishing: 10 \| Foraging: 30 \| Hunting: 35 \| Mining: 15 \| Woodcutting: 30  
+  Carpentry: 25 \| Cooking: 10\| Crafting: 20 \| Smithing: 15 \| Tailoring: 25 \| Trinketry: 1
 
 ## **Opening up Smithing, boosting Mining and the return to Barbantok**
 
@@ -210,7 +211,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go Northeast to Norsack Plains, do Gold Panning to level 30 Mining and 105 Gold Nuggets.  
 * Return to Kallaheim and get out your best **Agility** gear and a climbing tool  
 * Travel Northwest from Norsack Plains to Frostbite Mountains  
-* Do Mountain Climbing for the $$Iron Thermos  
+* Do Mountain Climbing for the \$\$Iron Thermos  
 * If you don’t have 150 Copper Ore, 150 Tin Ore and 100 Iron Ore (including what’s in your bank), get your **Mining** gear from Kallaheim, return to Frostbite Mountains and Mine Copper, Tin and Iron until you have that much  
 * Travel back to Kallaheim and Smith all of your Copper and Tin Ore into Bronze Bars, Silver Nuggets to Silver Bars, and Gold Nuggets into Gold Bars. Smith a Bronze Shield and enough Bronze Swords to hit level 20\. Then smith all of your Iron Ore into Iron Bars.  
   * Equip the sword/shield for the achievement to have all gear slots full **\[Normal Achievement 3\]**. If you don’t have an item for all gear slots you should soon.  
@@ -218,17 +219,17 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Take out your best **Carpentry** and **Crafting** gear. If you don't have enough Spruce Logs and Planks from chests to have 25 Spruce Planks also bring a Hatchet.  
 * Go to Casbrant Fields and Cut Spruce Trees until you have enough for 25 Spruce Planks  
 * Go to Barbantok and do Wood Carving for a **\!\!Carving Knife**, the \#\#Wooden Carved Bear Figurine **\[Collectible 4\]** and Carpentry to level 20 if not there.  
-* Do Tinkering for a **\!\!Wire Saw**, the \#\#Silver Pocket Watch **\[Collectible 5\]**, 200 times for a screwdriver bonus, and level 45 Crafting  
+* Do Tinkering for a **\!\!Wire Saw**, a **\!\!Clockwork Bird Egg**, the \#\#Silver Pocket Watch **\[Collectible 5\]**, 200 times for a screwdriver bonus, and level 45 Crafting  
 * Return to Kallaheim and with your best **No Materials/Double Rewards Carpentry** gear turn Spruce Logs into Planks until you have 25 planks.  
 * (OPTIONAL) If you got the Wire Saw and you have enough materials, try and get your trinketry up to level 12 to equip it. Create Jarvonian Flower Necklaces and shape all of your Rough Opals. If you got to level 5 but not to level 8, make 1-4 Silver Rings to hit level 8\. Once at level 8, shape all of your Star Pearls. If you got to level 10 but did not get to 12, you can make Silver Opal Rings to hit level 12 (or 14 to unlock Bronze Chisels). The only Trinketry Bench is in Winter’s End at the southern tip of Jarvonia, so you’ll need to do your work there\! Make sure your Pet Rock is equipped\!
 
 *Checkpoint*
 
-  Achievements: 14/17 | 4/36 | 0/20 | 0/1  
-  Collectibles: 5/52 | Total Achievement Points: 31  
+  Achievements: 14/17 \| 4/36 \| 0/20 \| 0/1  
+  Collectibles: 5/53 \| Total Achievement Points: 31  
   Agility: 45  
-  Fishing: 25 | Foraging: 30 | Hunting: 35 | Mining: 35 | Woodcutting: 30  
-  Carpentry: 30 | Cooking: 10 | Crafting: 45 | Smithing: 20 | Tailoring: 25 | Trinketry: 1
+  Fishing: 25 \| Foraging: 30 \| Hunting: 35 \| Mining: 35 \| Woodcutting: 30  
+  Carpentry: 30 \| Cooking: 10 \| Crafting: 45 \| Smithing: 20 \| Tailoring: 25 \| Trinketry: 1
 
 ## **Return to Port Skildar, prepping for Tool Upgrades**
 
@@ -240,11 +241,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * This collectible is a bit harder to find, but it is necessary to unlock the advanced kitchen and we need higher level cooking for several achievements anyway  
 * Return to Kallaheim and cook a Jelly Sandwich (you will need to cook 2x bread from wheat first) **\[Normal Achievement 5\]**  
 * Get your best **Carpentry** and **Smithing** gear, go to Port Skildar and do Brig Repair to 45 Carpentry  
-* Do Horseshoe Making to level 47 Smithing and a **\!\!Cooling Icicle Trinket**  
+* Do Horseshoe Making to level 47 Smithing and **\!\!Cooling Icicle Trinket \[Normal Achievement 6\]**  
 * Return to Kallaheim and get your best **Tailoring** gear and any leftover Linen Cloth  
-* Go back to Port Skildar and do Sail Repair to 40 Tailoring and a $$Spider Trinket. Use the Linen cloth for extra XP as Sail Repair is very slow leveling.  
+* Go back to Port Skildar and do Sail Repair to 40 Tailoring and a \$\$Spider Trinket. Use the Linen cloth for extra XP as Sail Repair is very slow leveling.  
 * Return to Kallaheim and get your **Pole Fishing** gear  
-* Go back to Port Skildar to do Sea Fishing (Rod) to Level 40  
+* Go back to Port Skildar to do Sea Fishing (Rod) to Level 40 and the \$\$Double Trouble Mittens  
 * Return to Kallaheim and equip your best **Efficiency** **Foraging** Gear  
 * Go to Frostbite Mountain and do Cliff Foraging for **\!\!Feather Cape** and level 45 Foraging  
 * We now need to hit level 45 Mining and Woodcutting. I recommend completing non-fine material gathering jobs from both Kallaheim and Azurazera job boards to get your Jarvonia rep up while leveling. Prioritize jobs that give faction/activity chests\! If you have no jobs to do, you can bank your steps, Mine Coal in Frostbite Mountains to 45 Mining, or Cut Oak Trees in the Nomad Woods to 45 Woodcutting.  
@@ -257,11 +258,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 14/17 | 5/36 | 0/20 | 0/1  
-  Collectibles: 6/52 | Total Achievement Points: 35  
+  Achievements: 14/17 \| 6/36 \| 0/20 \| 0/1  
+  Collectibles: 6/53 \| Total Achievement Points: 38  
   Agility: 50  
-  Fishing: 40 | Foraging: 45 | Hunting: 35 | Mining: 45 | Woodcutting: 45  
-  Carpentry: 45 | Cooking: 40 | Crafting: 45 | Smithing: 47 | Tailoring: 40 | Trinketry: 1
+  Fishing: 40 \| Foraging: 45 \| Hunting: 35 \| Mining: 45 \| Woodcutting: 45  
+  Carpentry: 45 \| Cooking: 40 \| Crafting: 45 \| Smithing: 47 \| Tailoring: 40 \| Trinketry: 1
 
 ## **End of Part 1 Summary**
 
@@ -285,8 +286,9 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * Miner’s Magnet  
   * Big Basket \+ Log Basket  
   * Sturdy Fishing Rod Rest  
+* While here I **STRONGLY** advise doing the job board whenever you can to get Syrenthia Chests. We particularly want the **\!\!Pearl Bracelet** which is quite easy to find in Syrenthia Chests. We also need to earn 25 reputation points to unlock the Undercurrent shop. The **\!\!Oxygen Tank** at 10 reputation points is also a great item as it counts as expert diving gear and goes in the backpack slot which is a less valuable gear slot than Helm/Chest/Legs.  
 * You need a diving set equipped in Syrenthia at all times, so the very first thing we want to do is replace the terrible Rusty Diving set so we’re not as heavily penalized. Plus we need higher tier diving sets to access all of Syrenthia.  
-* While here I **STRONGLY** advise doing the job board whenever you can to get Syrenthia Chests. We particularly want the **\!\!Pearl Bracelet** which is quite easy to find and we need to hit level 3 reputation to unlock the Undercurrent shop. The **\!\!Oxygen Tank** at 10 reputation is also a great item as it counts as expert diving gear and goes in the backpack slot which is a less valuable gear slot than Helm/Chest/Legs.  
+* Equip your best **Underwater Efficiency/Fine Item Agility** gear and do Merfolk Dancing 25 times to unlock the use of Kelp Diving Gear  
 * Equip your best **Underwater Efficiency Foraging** gear  
 * Go East to the Kelp Forest  
 * Do Kelp Foraging for 24 Kelp  
@@ -297,26 +299,27 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Equip your best **Underwater Efficiency Agility** gear  
 * Go South to Elara’s Lagoon  
 * Do Underwater Swimming 50 times for part of an achievement and to unlock the use of Hydrilium Diving Gear  
-  * There are also $$Flippers, but I recommend getting these after Hydrilium Diving Gear  
+  * There are also \$\$Flippers, but I recommend getting these after Hydrilium Diving Gear  
 * Return to Vastalume and bank everything
 
 *Checkpoint*
 
-  Achievements: 14/17 | 5/36 | 0/20 | 0/1  
-  Collectibles: 6/52 | Total Achievement Points: 35  
+  Achievements: 14/17 \| 6/36 \| 0/20 \| 0/1  
+  Collectibles: 6/53 \| Total Achievement Points: 38  
   Agility: 50  
-  Fishing: 40 | Foraging: 45 | Hunting: 35 | Mining: 45 | Woodcutting: 45  
-  Carpentry: 45 | Cooking: 40 | Crafting: 45 | Smithing: 47 | Tailoring: 40 | Trinketry: 1
+  Fishing: 40 \| Foraging: 45 \| Hunting: 35 \| Mining: 45 \| Woodcutting: 45  
+  Carpentry: 45 \| Cooking: 40 \| Crafting: 45 \| Smithing: 47 \| Tailoring: 40 \| Trinketry: 1
 
 ## **Grinding for Hydrilium Gear**
 
 * First let's get our Hydrilium Diving Set. The set does not gain too many stats from quality upgrades so we won’t be spending time farming out hundreds of Hydrilium to get high quality.  
 * With your best **Underwater Efficiency Mining** gear, go north from Vastalume to the Underwater Cave and Mine Volcanic Rock for 12 Volcanic Rocks  
 * Return to Vastalume and with your best **Underwater Crafting** gear turn those 12 Volcanic Rocks and 6 leftover Hardened Kelp from the previous step into 6 Hydrilium. Then using your best **Underwater Quality Outcome Smithing** gear, create one of each of the Expert Diving Set (Hydrilium Diving xxx)  
-* Return to Vastalume and with your best **Underwater Efficiency/Fine Item Agility** gear do Merfolk Dancing for the $$Merfolk Dress, a $$Dolphin Egg, the \#\#Letter from A. A. **\[Collectible 7\]**, and **Syrenthia Faction Reputation Level 3**  
+* Equip your best **Underwater Efficiency/Fine Item Agility** gear and do Merfolk Dancing for the \$\$Merfolk Dress, a \$\$Dolphin Egg, the \#\#Letter from A. A. **\[Collectible 7\]**, and **25 Syrenthia Faction Reputation Points**  
   * Sell an item to each of the 3 shops in Vastalume: Pearl of the Sea, Sunken Anchor, Undercurrent (10/20).  
   * Start hatching and leveling your Dolphin once you get it  
-* With your best **Underwater Efficiency Crafting** gear return to Elara’s Lagoon and do Underwater Basket Weaving 50 times **\[Normal Achievement 6\]**, a $$Flatpack Shark, and level 56 Crafting  
+  * You’ll eventually want to reach the full 150 reputation, but I wouldn’t prioritize beyond 25 points. Do easy/convenient jobs if you can but we’ll be back later to max this rep.  
+* With your best **Underwater Efficiency Crafting** gear return to Elara’s Lagoon and do Underwater Basket Weaving 50 times **\[Normal Achievement 7\]**, a \$\$Flatpack Shark, and level 56 Crafting  
   * (OPTIONAL) You can stop the activity as low as Crafting 46 if you want and level crafting through farming materials and making Hydrilium tools. It will be slower overall but you will end up with better quality tools and higher levels in several other skills.  
 * Now we want to make some decent Hydrilium tools. Each Great Quality tool will take around 20 attempts to make, so farm the following:  
   * **Underwater Efficiency/Fine Item Woodcutting** gear \-\> Kelp Forest  
@@ -343,11 +346,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 14/17 | 6/36 | 1/20 | 0/1  
-  Collectibles: 7/52 | Total Achievement Points: 44  
+  Achievements: 14/17 \| 7/36 \| 1/20 \| 0/1  
+  Collectibles: 7/53 \| Total Achievement Points: 47  
   Agility: 50  
-  Fishing: 40 | Foraging: 48 | Hunting: 35 | Mining: 47 | Woodcutting: 46  
-  Carpentry: 46 | Cooking: 40 | Crafting: 58 | Smithing: 48 | Tailoring: 40 | Trinketry: 1
+  Fishing: 40 \| Foraging: 48 \| Hunting: 35 \| Mining: 47 \| Woodcutting: 46  
+  Carpentry: 46 \| Cooking: 40 \| Crafting: 58 \| Smithing: 48 \| Tailoring: 40 \| Trinketry: 1
 
 ## **Into GDTE**
 
@@ -359,14 +362,15 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go to Frusenholm and buy the Oak Skis (89) and Backpack (4,999)  
 * Go NorthEast from Centaham to Fort of Permafrost, buy the \#\#Jarvonian Letter of Passage **\[Collectible 8\]** for 4,500 coins  
 * Go East to Noiseless Pass **\[Easy Achievement 15\]** and do Skate Skiing for a **\!\!Reindeer Egg** and 50 times to unlock the use of Oak and Super Skis  
-* Get Trellin reputation up to at least level 2 for the **\!\!Trusty Tent**, and Erdwise reputation up to level 5 for the full Proper set and to unlock Guard Duty. Do this by completing jobs in Granfiddich, Everhaven, and Blackspell Port.  
-  * **\*\*REMEMBER\*\*** do NOT accept any Fine Wooden Stick job requests  
+* Get at least 10 Trellin reputation points for the **\!\!Trusty Tent**. Get up to 45 Erdwise reputation points for the full Proper set and to unlock the Guard Duty activity. Do this by completing jobs in Granfiddich, Everhaven, and Blackspell Port.  
+  * **\*\*REMEMBER\*\*** do NOT accept/complete any Fine Wooden Stick job requests  
   * As you complete Erdwise jobs, keep an eye out for a **\!\!Zip Pouch** from Trinketry chests. I strongly recommend equipping this item if you can spare the tool slot as it will earn you passive gems which will greatly help with Trinketry as gems are so scarce. I recommend visiting the Mysterious Merchant in Granfiddich to buy the Zip Pouch once you get enough Trinketry Chips.  
+  * There is a collectible at the end of the Trellin reputation track, but there isn’t much else worth pursuing. I’d recommend going for 150 reputation points after the achiever cape.  
 * Go East and South to Granfiddich. Buy a **\!\!Sharp Machete** (1,140) and sell an item to each of the 4 shops: Bureau of Moss, Fish Market Stall, Food Market Stall, Tool Market Stall (14/20). If you did not get a **\!\!Hand Lantern** from a Mining Chest or a **\!\!Grappling Hook** from an Agility Chest, trade for enough chips to buy them.  
 * Go East and North from the Mangrove Forest to Farsand Coast  
 * Do Surface Swimming 200 times for credit towards the Hard achievement  
 * Go South to Salsfirth to bank and sell something to Paws are Us (15/20)  
-* If your Foraging happens to be at least level 50, equip your best **Efficiency Foraging** gear and two light sources, do Venture Into the Woods for \#\#Essence of the Swamp **\[Collectible 9\], \[Normal Achievement 7\]** then return to Salsfirth. If not, don't worry, it’ll get unlocked in the next section.  
+* If your Foraging happens to be at least level 50, equip your best **Efficiency Foraging** gear and two light sources, do Venture Into the Woods for \#\#Essence of the Swamp **\[Collectible 9\], \[Normal Achievement 8\]** then return to Salsfirth. If not, don't worry, it’ll get unlocked in the next section.  
   * Now that the Halfling area is unlocked, if you have 3 light sources already, do Halfling jobs to at least level 2 for access to the bank in Halfmaw Hideout.  
 * Equip your best **Efficiency Agility** gear and your Golden Skydisc and go East and East to Bilgemont Port  
 * Do the GDTE Skydisc Course 25 times and for the **\!\!Red Skydisc**  
@@ -374,11 +378,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 15/17 | 7/36 | 1/20 | 0/1  
-  Collectibles: 9/52 | Total Achievement Points: 50  
+  Achievements: 15/17 \| 8/36 \| 1/20 \| 0/1  
+  Collectibles: 9/53 \| Total Achievement Points: 53  
   Agility: 50  
-  Fishing: 40 | Foraging: 48 | Hunting: 35 | Mining: 47 | Woodcutting: 46  
-  Carpentry: 46 | Cooking: 40 | Crafting: 58 | Smithing: 48 | Tailoring: 40 | Trinketry: 1
+  Fishing: 40 \| Foraging: 48 \| Hunting: 35 \| Mining: 47 \| Woodcutting: 46  
+  Carpentry: 46 \| Cooking: 40 \| Crafting: 58 \| Smithing: 48 \| Tailoring: 40 \| Trinketry: 1
 
 ## **Prepping for Tailoring Upgrades**
 
@@ -393,27 +397,27 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go to Everhaven and do House Jumping for **\!\!Flowy Trousers** and Agility 55  
 * Go Southeast to Bilgemont Port, bank everything and equip your best **Fine Item Fishing Gear** and a magnetic item. Bring 2 light sources if you have the Halfling Bank unlocked. Sell an item to Gold'n Grail Bilgemont (18/20) and take out another item to sell.  
 * Go South to Blackspell Port and sell an item to Gold'n Grail Blackspell (19/20)  
-* Go Southwest from Blackspell Port to the Old Arena Ruins and do Magnet Fishing for 55 Fishing, a **\!\!Heron Trinket**, two **\!\!Old Gold Rings**, the \#\#Old War Sword **\[Collectible 11\]**, and “Fine” quality Trash **\[Normal Achievements 8, 9, 10\]**  
+* Go Southwest from Blackspell Port to the Old Arena Ruins and do Magnet Fishing for 55 Fishing, a **\!\!Heron Trinket**, two **\!\!Old Gold Rings**, the \#\#Old War Sword **\[Collectible 11\]**, and “Fine” quality Trash **\[Normal Achievements 9, 10\]**  
   * Once you find the “fine” trash you don’t need the fine item attribute anymore, focus on Efficiency/Collectibles. If you get everything else but NOT any fine trash you can keep looking here or do Litter Looting once you’re back in Kallaheim.  
 * Return to Halfmaw Hideout/Bilgemont Port and equip your best **Efficiency Hunting** gear (including Copper/Bronze Arrows).  
-* Go to Old Arena Ruins and do Lizard Hunting for 60 Lizard Tails. If you have spare Copper/Bronze arrows, use all but 1 for a chance at the $$Gecko Egg.   
+* Go to Old Arena Ruins and do Lizard Hunting for 60 Lizard Tails. If you have spare Copper/Bronze arrows, use all but 1 for a chance at the \$\$Gecko Egg.   
 * (OPTIONAL) If you run out of arrows before finding the egg, you can either come back later with more arrows or Mine Coal. Mining Coal is more AFK friendly but will take more steps on average compared to farming arrows and doing Lizard Hunting.  
 * Return to Halfmaw Hideout/Bilgemont Port and equip your best **Efficiency Foraging** gear along with your Jellyfishing (or Bug Catching) Net.  
-* Go Southwest, then West to Warrenfield and do Butterfly Catching for **\!\!Fireflies in a Jar**, the \#\#Blue Lotus Butterfly **\[Collectible 12\]**, a $$Chicken Egg, 100 Honeycombs, and 1000 total wheat (including what’s in your bank) **\[Normal Achievements 11, 12, 13\]**  
+* Go Southwest, then West to Warrenfield and do Butterfly Catching for **\!\!Fireflies in a Jar**, the \#\#Blue Lotus Butterfly **\[Collectible 12\]**, a \$\$Chicken Egg, 100 Honeycombs, and 1000 total wheat (including what’s in your bank) **\[Normal Achievements 11, 12, 13\]**  
   * Once you get your Chicken Egg start hatching it. If it hatches before you are finished with Butterfly Catching equip it while butterfly catching  
   * If you can’t bank at Halfmaw Hideout the closest bank is at Bilgemont Port.
 
 *Checkpoint*
 
-  Achievements: 15/17 | 13/36 | 1/20 | 0/1  
-  Collectibles: 12/52 | Total Achievement Points: 71  
+  Achievements: 15/17 \| 13/36 \| 1/20 \| 0/1  
+  Collectibles: 12/53 \| Total Achievement Points: 71  
   Agility: 55  
-  Fishing: 55 | Foraging: 55 | Hunting: 54 | Mining: 47 | Woodcutting: 50  
-  Carpentry: 48 | Cooking: 40| Crafting: 58 | Smithing: 48 | Tailoring: 40 | Trinketry: 1
+  Fishing: 55 \| Foraging: 55 \| Hunting: 54 \| Mining: 47 \| Woodcutting: 50  
+  Carpentry: 48 \| Cooking: 40\| Crafting: 58 \| Smithing: 48 \| Tailoring: 40 \| Trinketry: 1
 
 ## **Tailoring, Hunting and Halflings**
 
-* Return to Salsfirth. If you did not unlock the Halfling Zone, do Venture into the Woods with your **Efficiency Foraging** gear and get your Halfling reputation up to level 2\.  
+* Return to Salsfirth. If you did not unlock the Halfling Zone, do Venture into the Woods with your **Efficiency Foraging** gear and get your Halfling reputation up to 10 points.  
 * Equip your best **Efficiency Woodcutting** gear and 3 light sources, go to the Witched Woods and cut Bamboo Logs for a **\!\!Mummy Egg** and at least 400 Bamboo Logs. Start hatching your Mummy Egg immediately. **\[Normal Achievement 14\]**  
 * Bank everything in Salsfirth and get your best **No Materials/Double Rewards Smithing** gear as well as enough bars to make 20 sets of level 20+ arrows and 20 sets of level 30+ arrows. Iron (20) uses Spruce Logs, Steel (30) uses Maple Logs, and Tarsillium (40) uses Willow Logs.  
 * Go to Granfiddich to smith your bars.  
@@ -430,7 +434,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go to Halfling Campgrounds and do Bird Watching for 60 Dark Feathers.  
 * Go to Halfmaw Hideout and take out 1 copper/bronze arrow. Do Halfmaw Tracking once and sell the drop to the Adventurer’s Guild Outpost **\[Easy Achievement 17\]**  
 * Return to Halfmaw Hideout and get your best **Efficiency Foraging** gear, and two light sources.  
-* Go Northwest to Bog Top and do Swamp Foraging until you have a total of 60 Roots and optionally a $$Beaver Trinket  
+* Go Northwest to Bog Top and do Swamp Foraging until you have a total of 60 Roots and optionally a \$\$Beaver Trinket  
 * Return to Salsfirth and with your best **Quality Outcome Tailoring** gear make a Great (Blue) quality set of both the Rootweave and Shadowquill equipment.  
 * Using your best **No Materials/Double Rewards Tailoring** turn the rest of your Bamboo Logs into Linen Cloth.  
 * If you have leftover material, make as much tailored gear as you can to help level the skill. Prioritize Journeyman \> Rootweave \> Shadowquill \> Spikescale  
@@ -441,24 +445,24 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 14/36 | 1/20 | 0/1  
-  Collectibles: 12/52 | Total Achievement Points: 77  
+  Achievements: 17/17 \| 14/36 \| 1/20 \| 0/1  
+  Collectibles: 12/53 \| Total Achievement Points: 77  
   Agility: 57  
-  Fishing: 55 | Foraging: 55 | Hunting: 56 | Mining: 47 | Woodcutting: 51  
-  Carpentry: 49 | Cooking: 40 | Crafting: 58 | Smithing: 48 | Tailoring: 45 | Trinketry: 1
+  Fishing: 55 \| Foraging: 55 \| Hunting: 56 \| Mining: 47 \| Woodcutting: 51  
+  Carpentry: 49 \| Cooking: 40 \| Crafting: 58 \| Smithing: 48 \| Tailoring: 45 \| Trinketry: 1
 
 ##  **Finishing up GDTE (for now)**
 
 * Go to Blackspell Port and do Erdwise Dumpster Diving for 55 Foraging and a **\!\!Shrimp Trinket**  
 * Bank all the drops in Bilgemont Port, equip your best **Efficiency/XP Carpentry** gear and return to Blackspell Port  
-* Do Hull Repair until your Carpentry is level 58  
+* Do Hull Repair until your Carpentry is level 58 and you get a \$\$Sawmantis Egg  
 * Bank all the drops in Bilgemont Port, equip your best **Efficiency/XP Tailoring** gear and return to Blackspell Port. Bring along Linen Cloth for an extra XP boost, but save at least 350 or so in the bank.  
-* Do Large Sail Repair for a **\!\!Spider Trinket**, $$Sailor’s Hat, and until your Tailoring is level 58  
+* Do Large Sail Repair for a **\!\!Spider Trinket**, \$\$Sailor’s Hat, and until your Tailoring is level 58  
 * Bank everything in Bilgemont Port and equip your best **Efficiency** **Agility** gear  
 * Head South from Blackspell Port to the Red Coast  
 * Do Bodysurfing for a **\!\!Life Vest**, **\!\!Eel Trinket**, **\!\!Shark Tooth Trinket** and at least 100 times **\[Hard Achievement 2\]**  
 * Return to Bilgemont Port and equip your best **Efficiency** **Agility** gear including a Life Vest  
-* Go to Old Arena Ruins and do Kayaking for a **\!\!Lucky Rabbit Foot Trinket** and a $$Tortoise Egg  
+* Go to Old Arena Ruins and do Kayaking for a **\!\!Lucky Rabbit Foot Trinket** and a \$\$Tortoise Egg  
   * Start hatching your Tortoise Egg and equip the Tortoise pet for any non-agility activity.  
 * Go to Granfiddich and buy all 10 Tomatoes. Also buy what you’re missing from the following list: 1 chocolate, 2 milk/eggs/potatoes, and a **\!\!Sharp Knife**  
 * Return to Salsfirth, equip your best **No Material/Double Rewards Carpentry** gear and 3 light sources. It takes two of any Plank (Willow or lower) or 10 wood scrap (turning the 10 scrap into 2 Birch Planks) to make a Box Trap. Take out enough material to make 300 Box Traps.  
@@ -485,11 +489,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 15/36 | 3/20 | 0/1  
-  Collectibles: 13/52 | Total Achievement Points: 90  
+  Achievements: 17/17 \| 15/36 \| 3/20 \| 0/1  
+  Collectibles: 13/53 \| Total Achievement Points: 90  
   Agility: 57  
-  Fishing: 55 | Foraging: 55 | Hunting: 56 | Mining: 47 | Woodcutting: 51  
-  Carpentry: 58 | Cooking: 55 | Crafting: 58 | Smithing: 55 | Tailoring: 58 | Trinketry: 55
+  Fishing: 55 \| Foraging: 55 \| Hunting: 56 \| Mining: 47 \| Woodcutting: 51  
+  Carpentry: 58 \| Cooking: 55 \| Crafting: 58 \| Smithing: 55 \| Tailoring: 58 \| Trinketry: 55
 
 ## **Brief Detour to Spooktown**
 
@@ -511,7 +515,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * 1 Spectral Hunting Bow (Great quality)  
   * At least 20 total spectral items crafted **\[Normal Achievement 17\]**  
 * Equip your best **Efficiency Hunting** gear and your 300 Box Traps  
-* Go to Tendon Wet Fields and do Box Trapping 300 times **\[Normal Achievement 18\]** and a chance at a $$Tiger Egg. If you don’t get the egg we’ll be back later.  
+* Go to Tendon Wet Fields and do Box Trapping 300 times **\[Normal Achievement 18\]** and a chance at a \$\$Tiger Egg. If you don’t get the egg we’ll be back later.  
 * You should have opened 100 chests and traveled 100,000 steps **\[Normal Achievements 19, 20\]**  
 * You should also have 2 epic, 3 rare, 4 uncommon and 5 common drops. Equip the same rarities at the same time to satisfy the Taste the Rainbow Achievement **\[Normal Achievement 21\]**  
 * You should get the \#\#Western Continent Boat **\[Collectible 15\]** pass at 80 achievement points  
@@ -520,11 +524,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 21/36 | 3/20 | 0/1  
-  Collectibles: 15/52 | Total Achievement Points: 110  
+  Achievements: 17/17 \| 21/36 \| 3/20 \| 0/1  
+  Collectibles: 15/53 \| Total Achievement Points: 110  
   Agility: 57  
-  Fishing: 55 | Foraging: 55 | Hunting: 59 | Mining: 47 | Woodcutting: 50  
-  Carpentry: 58 | Cooking: 55 | Crafting: 58 | Smithing: 55 | Tailoring: 59 | Trinketry: 55
+  Fishing: 55 \| Foraging: 55 \| Hunting: 59 \| Mining: 47 \| Woodcutting: 50  
+  Carpentry: 58 \| Cooking: 55 \| Crafting: 58 \| Smithing: 55 \| Tailoring: 59 \| Trinketry: 55
 
 ## **End of Part 2 Summary**
 
@@ -539,7 +543,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 * Somewhere in this section you may get the Adoring Fan Statue from Achievement point rewards. This is a great way to earn passive Adventure Guild Tokens. Similar to the Zip Pouch, if you have mediocre tool options I’d strongly recommend using this.  
 * While in Jarvonia, prioritize leveling the Reindeer Pet until it reaches Adulthood, you should also have hatched 5 pets by now **\[Normal Achievements 22, 23\].**  
-* If you don’t have a Grappling Hook or Lily Pad, using your best **No Materials/Double Rewards Crafting** gear Upcycle Trash until you find a and $$Simple Rope  
+* If you don’t have a Grappling Hook or Lily Pad, using your best **No Materials/Double Rewards Crafting** gear Upcycle Trash until you find a and \$\$Simple Rope  
 * Using your best **No Materials/Double Rewards Cooking** gear, make 250ish Jelly Sandwiches  
 * Equip your best **Quality Outcome Tailoring** gear, take out 160 Linen Cloth, 60 Basic Leather, and 60 Aerodynamic Thread. Create the Linen/Leather first if you don’t have enough.  
 * Go to Frusenholm and create a Great (Blue) quality set of Aerofibril equipment. Prioritize Hands, then Chest. You can skip the Legs if you’d like as Flowy Trousers are almost always better until you get to Perfect quality or above.  
@@ -569,33 +573,34 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Return to Kallaheim and get your best **Efficiency Hunting** gear along with a Hunting Bow and your level 20+ arrows.  
 * Go to Nomad Woods and do Bear hunting 100 times **\[Hard Achievement 5\]**  
 * Now that we have the super skis, we should actively work on Jarvonia reputation. We can pair this with the 5,000 trees and 10,000 ore achievements.  
-* Try to complete every non-fine material gathering job given in both Kallaheim and Azurazera daily until you hit 100 reputation. Any duplicate chest gear like Hand Lanterns or Gold Pans can be turned in too if you don’t want the chips from the Mysterious Merchant as long as you remember to keep one to equip\! If you’re feeling adventurous you can also try your hand at crafting, but your Quality Outcome bonuses probably won’t be great so I wouldn’t try for anything beyond uncommon (green) or rare (blue) quality job requests.  
-  * If you finish with all the jobs you can either bank steps for completing tomorrow’s jobs, or do Sledding in Nurturing Nook Springs for even more reputation (especially once you get the Zippy Kicksled at 80 rep)  
+* Try to complete every non-fine material gathering job given in both Kallaheim and Azurazera weekly until you hit 100 reputation points. Any duplicate chest gear like Hand Lanterns or Gold Pans can be turned in too if you don’t want the chips from the Mysterious Merchant as long as you remember to keep one to equip\! If you’re feeling adventurous you can also try your hand at crafting, but your Quality Outcome bonuses probably won’t be great so I wouldn’t try for anything beyond uncommon (green) or rare (blue) quality job requests.  
+  * If you finish with all the jobs you can either bank steps for completing next week’s jobs, or do Sledding in Nurturing Nook Springs for even more reputation (especially once you get the Zippy Kicksled at 80 rep)  
 * Take your Hydrilium Diving set out of the bank, equip your best **Find Collectibles Net Fishing** gear and go to Azurazera  
 * Complete Cleaning the Holy Fountain once with your diving gear equipped **\[Normal Achievement 24\]**, then with your normal gear on continue the activity until you find the \#\#Flame of Azura and \#\#Cold Embrace **\[Collectibles 17,18\]**  
-  * Continue to to jobs while cleaning the fountain to hit 125 reputation which gives another collectible \#\#Sigil of the Ordained **\[Collectible 19\]** at 125 rep.  
-  * I recommend getting all the way to 150 reputation as the new bank location at Azurazera is extremely helpful in the next section
+  * Continue to to jobs while cleaning the fountain to hit 125 reputation points which gives another collectible \#\#Sigil of the Ordained **\[Collectible 19\]**.  
+  * I recommend getting all the way to 150 reputation points as the new bank location at Azurazera is extremely helpful in the next section
 
 *Checkpoint*
 
-  Achievements: 17/17 | 24/36 | 5/20 | 0/1  
-  Collectibles: 19/52 | Total Achievement Points: 133  
+  Achievements: 17/17 \| 24/36 \| 5/20 \| 0/1  
+  Collectibles: 19/53 \| Total Achievement Points: 133  
   Agility: 60  
-  Fishing: 57 | Foraging: 55 | Hunting: 60 | Mining: 50 | Woodcutting: 50  
-  Carpentry: 59 | Cooking: 55 | Crafting: 58 | Smithing: 56 | Tailoring: 60 | Trinketry: 55
+  Fishing: 57 \| Foraging: 55 \| Hunting: 60 \| Mining: 50 \| Woodcutting: 50  
+  Carpentry: 59 \| Cooking: 55 \| Crafting: 58 \| Smithing: 56 \| Tailoring: 60 \| Trinketry: 55
 
 ## **Exploring the rest of Jarvonia**
 
 * Return to a bank (Azurazera/Kallaheim) and equip your best **Efficiency Cage Fishing Gear**  
-* Go South from Black Eye Peak to Winter’s End and do Sea Fishing (Cage) for a **\!\!Pink Pearl Trinket** and $$Crustacean Call (or even 2 of them if you want)  
+* Go South from Black Eye Peak to Winter’s End and do Sea Fishing (Cage) for a **\!\!Pink Pearl Trinket** and \$\$Crustacean Call (or even 2 of them if you want)  
 * Return to a bank and get your best **Foraging** gear, Ring of Homesickness, and two Light Sources  
   * Also bring along some high impact **Efficiency Agility** gear as long as it doesn’t take up too much space (Like Feather Cape, Bert’s Skis, and Flowy Trousers). Make sure you have at least 20 spaces free.  
-* Return to Winter’s End and do Cave Foraging until you complete the achievement to forage 300 Mushrooms **\[Normal Achievement 25\]**  
-* Do Spring Bat Tracking to unlock the Venture into the Bog action in Granfiddich  
+* Return to Winter’s End and do Spring Cave Foraging until your bags are nearly full. This is the only source of Carrots which we’ll need for Sweet Carrot Pies.  
+* Equip the Agility gear you brought along and do Spring Bat Tracking to be transported to Bog Top in GDTE. This also unlocks the Venture into the Bog action in Granfiddich and Summer Cave Foraging in Bog Top  
+* Do Summer Cave Foraging in Bog Top until you get the \$\$Termite Egg and complete the achievement to forage 300 Mushrooms **\[Normal Achievement 25\]**. Bank in Halfmaw Hideout as needed.  
 * Homesickness Ring back to Kallaheim  
 * Go North from Norsack Plains to explore Winter Waves Glacier **\[Normal Achievement 26\]**  
-  * If desired, buy the $$Baby Penguin Ice Lure and $$Ice Netrod (4,000 coins each)  
-* If you want, now is a good time to go back to Nomad Woods and do Bear Hunting for the $$Weighted Vest, it provides quite a substantial Agility XP boost which can help with an upcoming achievement. You may need to make Arrows in order to do this.  
+  * If desired, buy the \$\$Baby Penguin Ice Lure and \$\$Ice Netrod (4,000 coins each)  
+* If you want, now is a good time to go back to Nomad Woods and do Bear Hunting for the \$\$Weighted Vest, it provides quite a substantial Agility XP boost which can help with an upcoming achievement. You will need to make Iron (or better) Arrows in order to do this.  
 * Equip your best **Fine Material Woodcutting** gear  
 * Go to Disenchanted Forest  
 * Cut Birch Trees until you complete the 5,000 trees achievement **\[Normal Achievement 27\]**  
@@ -603,7 +608,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Go to Frostbite Mountain  
 * Mine Copper until you find the **\!\!Jarvonian Crossword Puzzle** **\[Collectible 20\] \[Normal Achievement 28\]** and a chance at the “Fine” Rough Star Pearl (don’t continue to look for it if it doesn’t drop).  
 * Mine Coal at Frostbite Mountain until level 50 **\[Hard Achievement 6\]**  
-* (OPTIONAL) You can get your $$Gecko Egg here if you prefer it over Lizard Hunting  
+* (OPTIONAL) You can get your \$\$Gecko Egg here if you prefer it over Lizard Hunting  
 * Return to Kallaheim, equip your best **Find Collectibles Mining** gear, climbing tool and light source  
 * Go to Black Eye Peak and do Spelunking until you get the \#\#Ancient Ankh **\[Collectible 21\]** and reach level 60 Mining  
   * This activity ticks a lot of boxes. Collectible hunting while working towards 10k ores/100,000 coins, a chance at a rare Mummy, and decent agility XP toward hitting the 80 agility achievement.  
@@ -611,22 +616,24 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 28/36 | 6/20 | 0/1  
-  Collectibles: 21/52 | Total Achievement Points: 152 (Cape of Half-Achiever\!)  
+  Achievements: 17/17 \| 28/36 \| 6/20 \| 0/1  
+  Collectibles: 21/53 \| Total Achievement Points: 152 (Cape of Half-Achiever\!)  
   Agility: 65  
-  Fishing: 57 | Foraging: 55 | Hunting: 60 | Mining: 60 | Woodcutting: 50  
-  Carpentry: 59 | Cooking: 56 | Crafting: 58 | Smithing: 56 | Tailoring: 60 | Trinketry: 55
+  Fishing: 57 \| Foraging: 55 \| Hunting: 60 \| Mining: 60 \| Woodcutting: 50  
+  Carpentry: 59 \| Cooking: 56 \| Crafting: 58 \| Smithing: 56 \| Tailoring: 60 \| Trinketry: 55
 
 ## **Finishing Syrenthia Achievements**
 
 * Make sure while in Syrenthia prioritize leveling your Dolphin to adulthood  
-* Continue to complete Syrenthia jobs and attempt to reach level 5 to unlock \#\#Mark of the Trident, \#\#Mark of the Serpent, and \#\#Mark of the Deep One **\[Collectibles 22, 23, 24\]**  
+* Continue to complete Syrenthia jobs all the way to **150 Syrenthia Reputation points**. If you run out of jobs you can do Merfolk Dancing for additional rep or do the subsequent activities in Syrenthia while waiting for the Job board to refresh  
+  * This unlocks \#\#Mark of the Trident, \#\#Mark of the Serpent, and \#\#Mark of the Deep One **\[Collectibles 22, 23, 24\]**  
+  * This will also give the **\!\!Shell Snatcher**, **\!\!Tentacle Crown**, and **\!\!Bubble Berries Blueprint** which will come in handy later\!  
 * With your **No Materials/Double Reward Cooking** gear create all the Sweet Carrot Pies you can  
 * Cook 20 different recipes **\[Normal Achievement 29\]**  
   * You should have the materials to cook (or have cooked) the following 23 items:  
   * Perch, Shrimp, Nettle Tea, Carp, Bread, Pike, Porridge, Pancakes, Trout, Chocolate Milk, Bagel, Milk, Salmon, Jellyfish, Trout Soup, Mushroom Curry, Lobster, Mud Pie, Jelly Sandwich, Swordfish, Sweet Carrot Pie, Salmon Pie, Fried Fish Sandwich  
 * With your best **Quality Outcome Crafting** gear and whatever Farganite Bars/Mangrove Planks you’ve gotten from skill chests, try to make a Great (Blue) Quality Farganite Pickaxe  
-* Do Underwater Swimming with **Underwater Efficiency Agility** gear for $$Flippers if you want  
+* Do Underwater Swimming with **Underwater Efficiency Agility** gear for \$\$Flippers if you want  
 * Equip your best **Underwater Efficiency Spear Fishing** gear and go to Casbrant’s Grave  
   * Casbrant’s Grave is tagged as Spectral, make sure you’re using your Spectral Tools/Gear, Ghost Trap Pack, and Wraithwater Flower Necklace  
 * Do Sea Fishing (Spear) for the **\!\!Eye Patch**  
@@ -640,24 +647,27 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 * Do Cave Diving for a **\!\!Glowstick** then do Explore Underwater Cave  
 * Now that you’re in Bog Bottom, do Underwater Aqueduct Digging 100 times to unlock the Underwater Aqueduct Construction action and until you have found 1000 gold nuggets **\[Normal Achievement 30\]**  
 * Explore all the undiscovered zones in the Bog **\[Normal Achievement 31\]**  
-  * You could farm 1-2 $$Ring of Pandemonium (Underwater Aqueduct Digging using **Underwater Efficiency Mining** gear in Bog Bottom). The rings are great, but finding *one* will take hundreds of thousands of steps. Use dynamite consumables if you go for it.
+  * You could farm 1-2 \$\$Ring of Pandemonium (Underwater Aqueduct Digging using **Underwater Efficiency Mining** gear in Bog Bottom). The rings are great, but finding *one* will take hundreds of thousands of steps. Use dynamite consumables if you go for it.
 
 *Checkpoint*
 
-  Achievements: 17/17 | 31/36 | 6/20 | 0/1  
-  Collectibles: 27/52 | Total Achievement Points: 167  
+  Achievements: 17/17 \| 31/36 \| 6/20 \| 0/1  
+  Collectibles: 27/53 \| Total Achievement Points: 167  
   Agility: 65  
-  Fishing: 60 | Foraging: 60 | Hunting: 61 | Mining: 61 | Woodcutting: 50  
-  Carpentry: 59 | Cooking: 57 | Crafting: 58 | Smithing: 59 | Tailoring: 60 | Trinketry: 55
+  Fishing: 60 \| Foraging: 60 \| Hunting: 61 \| Mining: 61 \| Woodcutting: 50  
+  Carpentry: 59 \| Cooking: 57 \| Crafting: 58 \| Smithing: 59 \| Tailoring: 60 \| Trinketry: 55
 
 ## **Returning to Trinketry**
 
-* Go to Salsfirth, equip **Cooking** gear and take a Raw Shark to Granfiddich to cook it **\[Hard Achievement 7\]**  
+* Go to Salsfirth, equip your best **XP/No Materials Consumed Cooking** gear.   
+* Take your Raw Sharks/Anglerfish to Granfiddich and cook them **\[Hard Achievement 7\].** Keep cooking Sharks and Anglerfish until you reach level 65 Cooking. If you run out of Sharks/Anglerfish do Wine Grape Stomping to 65\.  
+* Return to Salsfirth, equip your best **XP/Efficiency Woodcutting** gear.  
+* Go to Mangrove Forest and cut Mangrove Trees until you reach 60 Woodcutting.  
 * Go to Bilgemont Port, equip your best **Transform Smithing** gear, and smith all your Silver and Gold Nuggets into Bars. Make sure you have at least 2 bars of each other Shield metal type that you haven’t yet created aside from Farganite (Iron/Steel/Tarsillium). We’ll have to do Farganite at an Advanced Forge later with the Gem Shield.  
   * Smith the rest of your ore into bars until you hit at least level 59 Smithing  
   * If you do NOT hit 59 Smithing, you can smith the silver nuggets which dropped as a byproduct of smithing bars or go to Port Skildar and do Horseshoe Making until 59  
 * Go to Bilgemont Port and equip your best **Chest Finding/XP Agility Gear** along with a weapon, shield, and light source  
-* Do Guard Duty in Bilgemont Port until you have 100,000 coins and 80 Agility **\[Hard Achievements 8, 9\]**. Get to 102,777 coins and buy the $$Map of Arenum for 25,000 if you want so you still have access to the Erdwise Trinketry Factory which requires holding 77,777 coins.  
+* Do Guard Duty in Bilgemont Port until you have 100,000 coins and 80 Agility **\[Hard Achievements 8, 9\]**. Get to 102,777 coins and buy the \$\$Map of Arenum for 25,000 if you want so you still have access to the Erdwise Trinketry Factory which requires holding 77,777 coins.  
   * Keep farming Gem Pouches until you can complete the Infinity Stones Achievement  
   * Hold on to at least one of each gem for Smithing a Gem Shield later\!  
 * Equip your best **Find Collectibles Trinketry** gear and go to Blackspell Port  
@@ -686,11 +696,11 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 31/36 | 13/20 | 0/1  
-  Collectibles: 28/52 | Total Achievement Points: 203  
+  Achievements: 17/17 \| 31/36 \| 13/20 \| 0/1  
+  Collectibles: 28/53 \| Total Achievement Points: 203  
   Agility: 80  
-  Fishing: 60 | Foraging: 58 | Hunting: 61 | Mining: 61 | Woodcutting: 50  
-  Carpentry: 59 | Cooking: 56 | Crafting: 58 | Smithing: 59 | Tailoring: 60 | Trinketry: 67
+  Fishing: 60 \| Foraging: 58 \| Hunting: 61 \| Mining: 61 \| Woodcutting: 50  
+  Carpentry: 59 \| Cooking: 65 \| Crafting: 58 \| Smithing: 59 \| Tailoring: 60 \| Trinketry: 67
 
 ## **End of Part 3 Summary**
 
@@ -702,10 +712,6 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 ## **Wallisia and Wrentmark**
 
-* Return to Wraithwater and equip your best **Efficiency Rod Fishing** gear  
-* Go to Tendon Wet Fields and do Flooded River Fishing for a $$Fishing Stringer  
-* Return to Wraithwater and equip your best **Find Collectibles Foraging** gear  
-* Go back to Tendon Wet Fields and do Flooded Field Scavenging for a **\!\!Jar of Dirt \[Collectible 29\]** and a $$Tiger Egg  
 * Return to Wraithwater to start the 5k ectoplasm grind. Wraithwater is a Spectral location, your Wraithwater Flower Necklace and Ghost Trap Pack should be equipped at all times in this zone.  
 * Farm bones with your **Fine Item Spectral Foraging** gear, farm Ectoplasm Rocks with your best **Fine Item Spectral Mining** gear and then turn those rocks into ectoplasm with your best **No Materials/Double Rewards Spectral Smithing** gear.  
   * At lower qualities, a Farganite Pickaxe will outperform a Spectral one. Farganite is better than the same quality Spectral tool until Excellent quality, at which point Spectral becomes the better option. (Good Spectral \< Good Farganite \< Great Spectral \< Great Farganite \< Excellent Spectral \= Excellent Farganite \< Perfect Farganite \< Perfect Spectral)  
@@ -715,15 +721,22 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * If you’re happy with the quality of your spectral gear, save 3,000 normal ectoplasm  
   * This should also complete the 5000 ectoplasm achievement **\[Hard Achievement 15\]**  
 * Buy the **\!\!Charter of the Drowned \[Collectible 30\]**  
-* Equip your best **Find Collectibles Foraging** gear and go South twice to Blackwater Fields  
-* Go SouthEast to discover Blackwater Lake and return to Blackwater Fields  
-* Do Dragonfly Catching for **\!\!Dragonfly Catching Net**, \#\#Brilliant Emerald Dragonfly **\[Collectible 31\]** (and a chance at a Rare Chicken Egg)  
-  * If you need to bank you can do so to the south in Blackrane  
+  * (OPTIONAL) If you already have 220 Achievement Points and have claimed the Quickdraw Map, I recommend visiting all the zones in Wallisia before continuing. The map gives amazing global bonuses for the zone if you’ve explored every location.  
+* Equip your best **Efficiency Rod Fishing** gear  
+* Go to Tendon Wet Fields and do Flooded River Fishing for a \$\$Fishing Stringer  
+* Return to Wraithwater and equip your best **Find Collectibles Foraging** gear  
+* Go back to Tendon Wet Fields and do Flooded Field Scavenging for a **\!\!Jar of Dirt \[Collectible 29\]** and a \$\$Tiger Egg  
+* Return to Wraithwater, equip your best **Efficiency Cooking** gear and go South twice to Blackwater Fields  
+* Go East to Stone Slinger’s Camp and do Controlled Burning for the \$\$Living Flame Egg  
+* Go SouthWest to discover Blackwater Lake and return to Blackwater Fields  
+* Go SouthWest to Blackrane and equip your best **Find Collectibles Foraging** gear  
+* Return to Blackwater Fields and do Dragonfly Catching for a **\!\!Dragonfly Catching Net**, \#\#Brilliant Emerald Dragonfly **\[Collectible 31\]** (and a chance at a Rare Chicken Egg)  
+  * If you need to bank you can do so in Blackrane  
 * Return to Blackrane and equip your best **Efficiency Net Fishing** gear  
-* Go South to Kildome Cross and do Isthmus Sea Fishing (Net) for the $$Fishnet Shirt  
+* Go South to Kildome Cross and do Isthmus Sea Fishing (Net) for the \$\$Fishnet Shirt  
 * Return to Blackrane and equip your best **Find Collectibles Agility** gear  
-* Go back to Kildome Cross and do Shoreline Scramble for $$Feather Boots and \#\#Shiny Broken Skydisk **\[Collectible 32\]**  
-* Equip your Camel Pet, go West to Myriadian Arc **\[Normal Achievement 33\]** and buy a $$Spice Rackpack (12,500 coins)  
+* Go back to Kildome Cross and do Shoreline Scramble for \$\$Feather Boots and \#\#Shiny Broken Skydisk **\[Collectible 32\]**  
+* Equip your Camel Pet, go West to Myriadian Arc **\[Normal Achievement 33\]** and buy a \$\$Spice Rackpack (12,500 coins)  
 * While in Wrentmark you must keep your Camel equipped.  
 * Equip your best **Find Collectibles Mining** gear and go North to Crown of Cinders  
   * (OPTIONAL) If you have at least 220 achievement points and a good stockpile of adventurer’s tokens, first equip your best **Efficiency Hunting** gear and go Northwest from the Crown of Cinders to Cactus Canyon. Do Twophointoh Hunt 10 times and buy the **\!\!Zorre’s Desert Gourdpack** for 750 Adventurer’s Tokens from the Adventurer’s Guild Miragepost. Just visiting the zone unlocks massive bonuses for the Quickdraw Map, and the gourdpack is an amazing item for the Backpack slot while in Wrentmark.  
@@ -731,8 +744,8 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 
 *Checkpoint*
 
-  Achievements: 17/17 | 33/36 | 15/20 | 0/1  
-  Collectibles: 33/52 | Total Achievement Points: 224
+  Achievements: 17/17 \| 33/36 \| 15/20 \| 0/1  
+  Collectibles: 33/53 \| Total Achievement Points: 224
 
 ## **Completing crafting Achievements and other grinds**
 
@@ -748,25 +761,25 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
   * Gather more fine sticks and stones using your best **Fine Item Woodcutting/Mining** gear by doing Branch Trimming in Coldington and Stone Quarrying in Sanguine Hills  
 * Return to Kallaheim and get your best **Efficiency/Double Reward/Action Foraging** gear and prepare for *the original* long grind  
   * Max Efficiency is 180%, feel free to focus on Find Collectibles, Chest Finding, or XP if you surpass this cap and have no double reward/action left to equip  
-* Go to the Winter Waves Glacier and do Glacier Foraging for the $$Blue Ice Sickle and \#\#Expedition Journal **\[Collectible 34\]**  
+* Go to the Winter Waves Glacier and do Glacier Foraging for the \$\$Blue Ice Sickle and \#\#Expedition Journal **\[Collectible 34\]**  
   * If you get lucky and get both drops quickly, you still need to complete the action 2,500 times **\[Hard Achievement 18\]**  
 * Return to Kallaheim and equip your best **Fine Material Mining** gear  
 * Go to the Pit of Pittance and do Surface Salt Mining for 50 “**Fine**” Salt Crystals  
-* Go to Vastalume, and with your best **No Materials/Double Reward Cooking** gear cook as much Mushroom Curry as you can  
-* Equip your best **Fine Item Foraging** gear. Bring consumables that improve your fine item drops. Veggie Soup \> Mushroom Curry \> Porridge.  
-* Go to Elara’s Lagoon and do Merfolk Farm Foraging until you have at least 50 “**Fine**” Salty Hops.  
-* Each time you return to Vastalume to bank, with your best **No Materials/Double Rewards Cooking** gear cook all of your “**Fine”** Saltrum using Fruit Cake consumables if you have them and Underwater Salads/Beer otherwise until you have 85 total “Fine” Saltrum  
-  * 50 salt/hops should be enough to create the 85 Fine Saltrum you need. If you get unlucky you may need to go back and gather additional Fine Salt Crystals  
-  * Also cook at least 5 Underwater Salads the first time you return to Vastalume **\[Normal Achievement 35\]**  
-* Cook Wine and Beer to finish the 500 Alcohol achievement **\[Normal Achievement 36\]**. You’ll need around 1000 berries or 600 wheat (or a mix of the two) to get there with proper double reward/no materials consumed gear. Try not to use your entire stock of wheat in case you need to make more Sweet Carrot Pies in the future.  
-  * Completing this will give you 15 “Fine” Saltrum **\[Extreme Achievement 1\]**  
+* Go to Vastalume, and with your best **No Materials/Double Reward Cooking** gear cook as much Mushroom Curry as you can, also create 100 Bubble Berries if you can.  
+* Cook Wine and Beer to finish the 500 Alcohol achievement **\[Normal Achievement 35\]**. You’ll need around 1000 berries or 600 wheat (or a mix of the two) to get there with proper double reward/no materials consumed gear. Try not to use your entire stock of wheat or berries in case you need to make more Sweet Carrot Pies or Bubble Berries in the future.  
+* Equip your best **Fine Item Foraging** gear. Bring consumables that improve your fine item drops. Veggie Soup \> Mushroom Curry \> Bubble Berries \> Porridge  
+  * Assuming your Syrenthia reputation is maxed, you can equip the Tentacle Crown and Oxygen Tank for 2 pieces of diving equipment. Then for the other item you can use Bubble Berries \+ Conservationist Chest/Legs or Veggie Soup/Mushroom Curry \+ Merfolk Dance Skirt/Corslet or some combination like that. Play around with your gear to maximize Fine Item drops while maintaining the 3pc diving set.  
+* Go to Elara’s Lagoon and do Merfolk Farm Foraging for “**Fine**” Salty Hops.  
+* Each time you return to Vastalume to bank, with your best **No Materials/Double Rewards Cooking** gear cook all of your “**Fine”** Saltrum using Fruit Cake consumables (if you have them, Underwater Salads/Beer otherwise) until you have the 100 total “Fine” Saltrum needed for the Extreme Achievement **\[Extreme Achievement 1\]**  
+  * You get 15 fine saltrum from the previous achievement, and 3 more from Syrenthia reputation. 45 fine salt/hops should be enough to create the remaining 82 Fine Saltrum you need. If you get unlucky you may need to go back and gather additional Fine Salt Crystals  
+  * Also cook at least 5 Underwater Salads the first time you return to Vastalume **\[Normal Achievement 36\]**  
 * By now you should have hit the 10,000 ore achievement **\[Hard Achievement 19\]**. If not there are a bunch of options available. Some include Mine Crystal Coal for a Rare Pet egg if you don’t have one, Mine Ectoplasm Rocks to upgrade your Spectral Tools, do Spelunking if you skipped the Ancient Ankh, or Mine Copper to knock it out as quickly as possible.  
 * If you did not find a Rare Pet egg in your travels, go back and do so now. Dragonfly Catching for Chicken Eggs technically has the lowest W.E.A.R.  **\[Hard Achievement 20\]**
 
 *Checkpoint*
 
-  Achievements: 17/17 | 36/36 | 20/20 | 1/1  
-  Collectibles: 34/52 | Total Achievement Points: 269 (Cape of Achiever\!)
+  Achievements: 17/17 \| 36/36 \| 20/20 \| 1/1  
+  Collectibles: 34/53 \| Total Achievement Points: 269 (Cape of Achiever\!)
 
 ## **Endgame Grinds**
 
@@ -777,7 +790,7 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 ### **Horn of Respite: Rescue Team** (Agility) \- Need Climbing Tool and Skis
 
 * Max Efficiency: 150  
-* The reason you may want to return here is to farm tokens for the $$Cape of the Trailblazer, $$Seth’s Swamp Compass, and/or to gather the rare items from Adventuring Guild Chests  
+* The reason you may want to return here is to farm tokens for the \$\$Cape of the Trailblazer, \$\$Seth’s Swamp Compass, and/or to gather the rare items from Adventuring Guild Chests  
   * You’ll need to open roughly 500 chests before you can expect to find all items  
   * The Trailblazer cape will save you some steps when collectible hunting, but you need to spend so many steps getting it that it's probably not worth it.
 
@@ -790,12 +803,12 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 ### **Bog Bottom: Underwater Aqueduct Digging** (Mining) \- Need Adv. Diving Gear, 2x Lights, and Pickaxe
 
 * Max Efficiency: 190  
-* $$Ring of Pandemonium (W.E.A.R.: \~590,000) (can go for two if desired)
+* \$\$Ring of Pandemonium (W.E.A.R.: \~590,000) (can go for two if desired)
 
 ### **Stalking Yew Woods: Unicorn Hunting** (Hunting) \- Need Bow and level 30+ Arrows
 
 * Max Efficiency: 260  
-* $$Swift Sight Goggles (W.E.A.R.: \~85,000)
+* \$\$Swift Sight Goggles (W.E.A.R.: \~85,000)
 
 ### **Horn of Respite: Treasure Hunt** (Foraging)
 
@@ -841,25 +854,29 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
 ### **Reputation**
 
 * Jarvonia (can be farmed by Sledding or Cleaning the Holy Water Fountain, 100 completions per point)  
-  * $$Ice Axe, $$Warm Beanie, $$Warm Jacket at 20, 30, 45 points  
+  * \$\$Ice Axe, \$\$Warm Beanie, \$\$Warm Jacket at 20, 30, 45 points  
   * Access to the Bigloo shop in Winter Waves Glacier at 60 points  
-    * $$Baby Penguin Ice Lure, $$Ice Netrod sold for 4k coins each  
-  * $$Zippy Kicksled at 80 points  
+    * \$\$Baby Penguin Ice Lure, \$\$Ice Netrod sold for 4k coins each  
+  * \$\$Zippy Kicksled at 80 points, this drastically speeds up reputation gain from the Sledding activity  
   * \#\#Sigil of the Ordained at 125 points  
   * Access to a new bank in Azurazera at 150 points  
   * Various mining consumables and unique mining equipment from the chests  
-* Trellin (no way to farm aside from completing jobs)  
-  * **\!\!Trusty Tent**, $$Mosquito Net Hat at 10, 30 points  
+* Trellin (can be farmed by Thicket Clearing, 100 completions per point)  
+  * **\!\!Trusty Tent**, \$\$Mosquito Net Hat at 10, 30 points  
+  * \$\$Greenwood Hacker at 100 points, this drastically speeds up reputation gain from the Thicket Clearing activity  
+  * \#\#Trellin logging badge at 150 points  
   * Various woodcutting consumables and unique woodcutting equipment from the chests  
 * Erdwise (can be farmed by Antique Market Assessor, 100 completions per point)  
-  * $$Proper Cape/Boots/Hat/Pants/Shirt at 5/10/20/30/45 points  
-    * These give Quality Outcome bonuses to Trinketry and should be farmed before any expensive Jewelry is created  
+  * \$\$Proper Cape/Boots/Hat/Pants/Shirt at 5/10/20/30/45 points  
   * Various trinketry consumables and unique trinketry equipment from the chests  
 * Halfling (can be farmed by Underwater Aqueduct Construction, 100 completions per point)  
   * Grants access to a bank in Halfmaw Hideout at 20 points and access to the Advanced Sawmill at 5 points (and additional Carpentry bonuses while using the sawmill at 10, 20, 30 and 45 points)  
   * Various carpentry consumables and unique carpentry equipment from the chests  
 * Syrenthia (can be farmed by Merfolk Dancing, 50 completions per point)  
-  * $$Fin Gloves, **\!\!Oxygen Tank**, \#\#Mark of the Trident, \#\#Mark of the Serpent, \#\#Mark of the Deep One at 5, 10, 20, 30, 45 points  
+  * \$\$Fin Gloves, **\!\!Oxygen Tank**, \#\#Mark of the Trident, \#\#Mark of the Serpent, \#\#Mark of the Deep One at 5, 10, 20, 30, 45 points  
+  * **\!\!Shell Snatcher** at 80 points  
+  * **\!\!Tentacle Crown** at 125 points  
+  * **\!\!Bubble Berries blueprint** at 150 points  
   * Various consumables and unique equipment from the chests  
     * Merfolk Dance set gives global bonuses and can fill in as Diving Gear
 
@@ -897,4 +914,5 @@ We'll be focusing on rare activity drops/collectibles as well as filling out our
     * Collectible Hunting \- Gold Jade Ring  
     * Money or Chest Farming \- Gold Sunstone Ring  
     * XP Farming \- Old Gold Rings (drop from Activities)  
-* For Amulets the main question is if the Amulet of the Animal Kingdom is better than the activity specific Amulet. The Animal Kingdom amulet has an odd collection of stats. It’s probably best in slot for XP grinding any skill with high values in XP, Chest Finding, and Lowered Step Count. But if you’re farming materials or crafting gear the activity specific amulet is usually better.
+* For Amulets the main question is if the Amulet of the Animal Kingdom is better than the activity specific Amulet. The Animal Kingdom amulet has an odd collection of stats. It’s probably best in slot for XP grinding any skill with high values in XP, Chest Finding, and Lowered Step Count. But if you’re farming materials or crafting gear the activity specific amulet is usually better.  
+* The best source of lower level gems is Adobe Jumping in Myriadian Arc, Sun stones from Silver/Gold mining, and Ethernite from Gem pouches (Guard Duty)
